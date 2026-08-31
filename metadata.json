@@ -1,0 +1,6 @@
+{
+  "name": "Nuestra Historia",
+  "description": "Una experiencia web cinematográfica, elegante y reflexiva creada para revivir momentos especiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

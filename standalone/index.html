@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Nuestra Historia</title>
+  <meta name="description" content="Una pequeña parte de nuestra historia.">
+  
+  <!-- Tipografías elegantes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Overlay sutil de grano de película -->
+  <div class="film-grain"></div>
+
+  <!-- ==========================================
+       1. PORTADA
+       ========================================== -->
+  <section id="portada" class="section hero-section">
+    <div class="hero-bg-container">
+      <img id="hero-img" src="fotos/foto_portada.jpg" alt="Portada" class="hero-bg" onerror="this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=2000&q=85'">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-top-tag">
+      <span>✦ MEMORIA VISUAL ✦</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="gold-divider"></div>
+      <h1 class="hero-title">Hay recuerdos que merecen ser vistos una vez más...</h1>
+      <p class="hero-subtitle">Una pequeña parte de nuestra historia.</p>
+      <div class="gold-divider"></div>
+      
+      <button id="btn-comenzar" class="btn-primary">
+        Comenzar
+      </button>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>DESLIZA PARA RECORRER</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       2. INTRODUCCIÓN
+       ========================================== -->
+  <section id="introduccion" class="section intro-section reveal">
+    <div class="container-narrow text-center">
+      <div class="section-tag">Prólogo</div>
+      <blockquote class="intro-quote">
+        &ldquo;A veces estamos tan concentrados en lo que viene después, que olvidamos mirar todo lo que está sucediendo frente a nosotros.&rdquo;
+      </blockquote>
+      <p class="intro-subquote">
+        Hoy quiero tomarme una pausa para recordar con calma y gratitud.
+      </p>
+      <div class="gold-divider-center"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. GALERÍA / RECUERDOS (Generada dinámicamente desde script.js)
+       ========================================== -->
+  <section id="galeria-recuerdos" class="section gallery-section">
+    <div class="container" id="memories-container">
+      <!-- Los recuerdos se renderizan aquí desde script.js para fácil edición -->
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. LÍNEA DE TIEMPO
+       ========================================== -->
+  <section id="linea-de-tiempo" class="section timeline-section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="badge">Cronología</span>
+        <h2 class="section-title">Nuestra Línea de Tiempo</h2>
+        <p class="section-subtitle">Una mirada en orden a los capítulos que marcaron el camino.</p>
+      </div>
+
+      <div class="timeline-container" id="timeline-container">
+        <!-- Renderizado dinámicamente desde script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. SECCIÓN DE REFLEXIÓN
+       ========================================== -->
+  <section id="reflexion" class="section reflection-section reveal">
+    <div class="container-narrow text-center">
+      <div class="gold-divider-center"></div>
+      <h2 class="reflection-heading">
+        &ldquo;A veces uno entiende el valor de algo cuando finalmente se detiene a mirarlo.&rdquo;
+      </h2>
+      <div class="reflection-body">
+        <p>Estuve demasiado concentrado en construir el futuro y no presté suficiente atención al presente.</p>
+        <p>Hoy entiendo que estar presente también es una forma de cuidar.</p>
+        <p>Reconozco con total madurez los momentos en los que mi atención no estuvo a la altura del cariño que me brindaste.</p>
+      </div>
+      <div class="reflection-closing">
+        <em>El respeto y el valor de lo que construimos merecen esta honestidad.</em>
+      </div>
+      <div class="gold-divider-center"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. ÚLTIMOS RECUERDOS
+       ========================================== -->
+  <section id="ultimos-recuerdos" class="section last-memories-section">
+    <div class="container">
+      <div class="section-header text-center reveal">
+        <span class="badge">Memoria Final</span>
+        <h2 class="section-title">Destellos que permanecen</h2>
+        <p class="section-subtitle">Imágenes que guardan lo mejor de lo que fuimos.</p>
+      </div>
+
+      <div class="last-memories-grid" id="last-memories-container">
+        <!-- Renderizado dinámicamente desde script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. PANTALLA FINAL
+       ========================================== -->
+  <section id="pantalla-final" class="section final-section">
+    <div class="container-narrow text-center">
+      <div id="final-part-1" class="final-text final-part-1">
+        <p>Gracias por cada momento.</p>
+      </div>
+
+      <div id="final-part-2" class="final-text final-part-2">
+        <p>Hay algo más que quiero decirte...</p>
+      </div>
+
+      <div id="final-part-3" class="final-text final-part-3">
+        <div class="gold-divider-center"></div>
+        <p>Pero esta vez prefiero hacerlo mirándote a los ojos.</p>
+      </div>
+
+      <div id="final-signature" class="final-signature">
+        <p>— Christian</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
